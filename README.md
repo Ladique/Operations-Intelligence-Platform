@@ -147,15 +147,11 @@ Operations-Intelligence-Platform/
 │       ├── worldbank_nigeria_flaring_2012_2025.csv
 │       └── oil_and_flaring_master.csv
 ├── script/
-│   ├── header_checker.py
 │   ├── prepare_data.py
 │   ├── inspect_worldbank.py
 │   └── combined_dataset.py
-├── dashboard/
-│   └── Operations_Intel.pbix
 ├── screenshots/
 │   ├── 01_executive_overview.png
 │   └── 02_flaring_availability.png
-├── requirements.txt
 └── README.md
 ```
