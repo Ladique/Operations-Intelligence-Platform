@@ -40,10 +40,10 @@ This project provides a practical **Operations Intelligence Platform** combining
 ## Dashboard Views
 
 ### Executive Overview
-![Executive Overview](screenshots/01_executive_overview.png)
+![Executive Overview](screenshots/01_executive_overview)
 
 ### Flaring & Availability
-![Flaring & Availability](screenshots/02_flaring_availability.png)
+![Flaring & Availability](screenshots/02_flaring_availability)
 
 ---
 
